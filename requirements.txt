@@ -1,0 +1,6 @@
+streamlit
+folium
+streamlit-folium
+# cd Smart_Route_System
+
+# streamlit run app.py
